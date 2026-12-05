@@ -1,0 +1,704 @@
+{
+  "backend": "ibm_kingston",
+  "shots": 2000,
+  "chain": [
+    65,
+    66,
+    67,
+    57,
+    47,
+    46,
+    45,
+    37,
+    25,
+    26,
+    27,
+    28,
+    29,
+    38,
+    49,
+    50,
+    51,
+    58,
+    71,
+    70,
+    69,
+    78,
+    89,
+    88,
+    87,
+    97,
+    107,
+    108,
+    109,
+    110,
+    111,
+    98,
+    91,
+    92,
+    93,
+    79,
+    73,
+    74,
+    75,
+    59,
+    55,
+    54,
+    53,
+    39,
+    33,
+    34,
+    35,
+    19,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    16,
+    23,
+    22,
+    21,
+    36,
+    41,
+    42,
+    43,
+    56,
+    63,
+    62,
+    61,
+    76,
+    81,
+    82,
+    83,
+    96,
+    103,
+    104,
+    105,
+    117,
+    125,
+    126,
+    127,
+    137,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    139,
+    135,
+    134
+  ],
+  "args": {
+    "backend": "ibm_kingston",
+    "taus": "544,2240",
+    "meas_dt": 528,
+    "shots": 2000,
+    "max_exec": 60,
+    "submit": true,
+    "analyze": ""
+  },
+  "preflight": {
+    "circuits": 27,
+    "executions": 54000,
+    "if_else_total": 0,
+    "rep_delay_s": 0.00025,
+    "estimate_s": 15.8,
+    "estimate_simple_s": 20.9
+  },
+  "circuits": [
+    {
+      "test": "P",
+      "variant": "none",
+      "tau_dt": 0,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 6,
+        "sx": 3,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 8
+    },
+    {
+      "test": "P",
+      "variant": "none",
+      "tau_dt": 0,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "P",
+      "variant": "none",
+      "tau_dt": 0,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 10
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 6,
+        "sx": 3,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 9
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 6,
+        "delay": 6,
+        "x": 4,
+        "sx": 3,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 13
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "delay": 6,
+        "sx": 5,
+        "x": 4,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 16
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 544,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "delay": 6,
+        "sx": 5,
+        "x": 4,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 15
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 6,
+        "sx": 3,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 9
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "P",
+      "variant": "idle",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "delay": 2,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 6,
+        "delay": 6,
+        "x": 4,
+        "sx": 3,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 13
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "delay": 6,
+        "sx": 5,
+        "x": 4,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 16
+    },
+    {
+      "test": "P",
+      "variant": "xx",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "delay": 6,
+        "sx": 5,
+        "x": 4,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 15
+    },
+    {
+      "test": "P",
+      "variant": "xy4",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "delay": 10,
+        "x": 8,
+        "sx": 3,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 19
+    },
+    {
+      "test": "P",
+      "variant": "xy4",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "XX",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 14,
+        "delay": 10,
+        "x": 8,
+        "sx": 5,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 22
+    },
+    {
+      "test": "P",
+      "variant": "xy4",
+      "tau_dt": 2240,
+      "n_swaps": 0,
+      "setting": "YY",
+      "layout": [
+        65,
+        66
+      ],
+      "ops": {
+        "rz": 12,
+        "delay": 10,
+        "x": 8,
+        "sx": 5,
+        "measure": 2,
+        "cz": 1,
+        "barrier": 1
+      },
+      "depth": 21
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "XX",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "YY",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 16
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "XX",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 19
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "tau_dt": 0,
+      "n_swaps": 1,
+      "setting": "YY",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 18
+    },
+    {
+      "test": "A",
+      "variant": "xx",
+      "tau_dt": 528,
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "delay": 6,
+        "x": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 20
+    },
+    {
+      "test": "A",
+      "variant": "xx",
+      "tau_dt": 528,
+      "n_swaps": 1,
+      "setting": "XX",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "delay": 6,
+        "x": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 23
+    },
+    {
+      "test": "A",
+      "variant": "xx",
+      "tau_dt": 528,
+      "n_swaps": 1,
+      "setting": "YY",
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "delay": 6,
+        "x": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 22
+    }
+  ],
+  "timestamp": "20261201-155601",
+  "job_id": "dc76v0inj2vs73dntv70",
+  "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+    "timestamps": {
+      "created": "2026-12-01T06:56:02.678683Z",
+      "finished": "2026-12-01T06:56:34.795741Z",
+      "running": "2026-12-01T06:56:04.408867Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 17,
+      "value": 0.267988,
+      "unit": "resource_units",
+      "status": "complete"
+    },
+    "circuits_execution_time_ns": 14324920576
+  },
+  "usage_seconds": 17,
+  "wall_seconds": 40.102492332458496
+}

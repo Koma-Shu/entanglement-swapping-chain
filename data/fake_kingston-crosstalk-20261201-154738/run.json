@@ -1,0 +1,733 @@
+{
+  "backend": "fake_kingston",
+  "shots": 4000,
+  "chain": [
+    65,
+    66,
+    67,
+    57,
+    47,
+    46,
+    45,
+    37,
+    25,
+    26,
+    27,
+    28,
+    29,
+    38,
+    49,
+    50,
+    51,
+    58,
+    71,
+    70,
+    69,
+    78,
+    89,
+    88,
+    87,
+    97,
+    107,
+    108,
+    109,
+    110,
+    111,
+    98,
+    91,
+    92,
+    93,
+    79,
+    73,
+    74,
+    75,
+    59,
+    55,
+    54,
+    53,
+    39,
+    33,
+    34,
+    35,
+    19,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    16,
+    23,
+    22,
+    21,
+    36,
+    41,
+    42,
+    43,
+    56,
+    63,
+    62,
+    61,
+    76,
+    81,
+    82,
+    83,
+    96,
+    103,
+    104,
+    105,
+    117,
+    125,
+    126,
+    127,
+    137,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    139,
+    135,
+    134
+  ],
+  "args": {
+    "backend": "fake_kingston",
+    "chain": "",
+    "chain_n": "1",
+    "delay_dt": 544,
+    "shots": 4000,
+    "max_exec": 60,
+    "submit": false,
+    "analyze": ""
+  },
+  "preflight": {
+    "circuits": 24,
+    "executions": 96000,
+    "if_else_total": 0,
+    "rep_delay_s": 0.00025,
+    "estimate_s": 26.5,
+    "estimate_simple_s": 35.6
+  },
+  "circuits": [
+    {
+      "test": "A",
+      "variant": "seq",
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 16
+    },
+    {
+      "test": "A",
+      "variant": "seq",
+      "n_swaps": 1,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 19
+    },
+    {
+      "test": "A",
+      "variant": "seq",
+      "n_swaps": 1,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 18
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "delay": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 16
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "n_swaps": 1,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "delay": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 19
+    },
+    {
+      "test": "A",
+      "variant": "idle",
+      "n_swaps": 1,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "delay": 4,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 3
+      },
+      "depth": 18
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "n_swaps": 1,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 18,
+        "sx": 9,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "n_swaps": 1,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 22,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "A",
+      "variant": "post",
+      "n_swaps": 1,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        67,
+        57
+      ],
+      "ops": {
+        "rz": 20,
+        "sx": 11,
+        "measure": 4,
+        "cz": 3,
+        "barrier": 2
+      },
+      "depth": 15
+    },
+    {
+      "test": "B",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 6,
+        "measure": 5,
+        "sx": 3,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 9
+    },
+    {
+      "test": "B",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "B",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "B",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 6,
+        "measure": 5,
+        "sx": 3,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 10
+    },
+    {
+      "test": "B",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 13
+    },
+    {
+      "test": "B",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "B",
+      "variant": "none",
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 6,
+        "measure": 5,
+        "sx": 3,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 9
+    },
+    {
+      "test": "B",
+      "variant": "none",
+      "n_swaps": 0,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "B",
+      "variant": "none",
+      "n_swaps": 0,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        66,
+        64,
+        67,
+        77
+      ],
+      "spectators": [
+        64,
+        67,
+        77
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 5,
+        "measure": 5,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "B2",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 4,
+        "measure": 3,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 9
+    },
+    {
+      "test": "B2",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 12
+    },
+    {
+      "test": "B2",
+      "variant": "meas",
+      "n_swaps": 0,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 0,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 6,
+        "measure": 3,
+        "barrier": 2,
+        "cz": 1
+      },
+      "depth": 11
+    },
+    {
+      "test": "B2",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "ZZ",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 8,
+        "sx": 4,
+        "measure": 3,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 10
+    },
+    {
+      "test": "B2",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "XX",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 13
+    },
+    {
+      "test": "B2",
+      "variant": "idle",
+      "n_swaps": 0,
+      "setting": "YY",
+      "mode": "post",
+      "wait_dt": 544,
+      "layout": [
+        65,
+        77,
+        66
+      ],
+      "spectators": [
+        66
+      ],
+      "ops": {
+        "rz": 10,
+        "sx": 6,
+        "measure": 3,
+        "barrier": 2,
+        "delay": 2,
+        "cz": 1
+      },
+      "depth": 12
+    }
+  ],
+  "timestamp": "20261201-154738",
+  "t1_confound": {
+    "1": 0.013160056934185175
+  },
+  "job_id": "local",
+  "wall_seconds": 2.5846400260925293
+}
